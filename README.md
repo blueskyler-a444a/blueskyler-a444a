@@ -1,51 +1,52 @@
 # Skyler Blue Spillers
 
-**Skyler Blue Spillers — Founder of SKYCOIN4444 | Full-Stack Software Engineer | DevOps & AI Integration | Author**
+**Founder of SKYCOIN4444 | Software Engineer | AI, Cloud & DevOps**
 
-Welcome to the official GitHub profile of **Skyler Blue Spillers**. This account is maintained by Skyler Blue Spillers, founder of SKYCOIN4444 and Innovative Information Technology Resolutions LLC (IITR).
+I’m Skyler Blue Spillers, a technology founder and software developer building **SKYCOIN4444** and exploring practical applications of AI, education, community software, and cloud engineering.
 
-- **GitHub profile:** [github.com/blueskyler-a444a](https://github.com/blueskyler-a444a)
-- **LinkedIn:** [Skyler Blue Spillers](https://www.linkedin.com/in/skyler-spillers-7ab494419)
-- **Personal website:** [skylerbluespillers.online](https://skylerbluespillers.online)
-- **SKYCOIN4444:** [skycoin4444.com](https://skycoin4444.com)
+This profile is the public development portfolio for my work. It highlights current projects, engineering interests, and verifiable project documentation.
 
-## About Skyler Blue Spillers
+## Official links
 
-I'm Skyler Blue Spillers, founder of **SKYCOIN4444** and Innovative Information Technology Resolutions LLC (IITR). I build full-stack software, cloud infrastructure, and practical AI integrations, with a focus on making ambitious products reliable, understandable, and useful.
+- **SKYCOIN4444:** https://skycoin4444.com
+- **Main project repository:** https://github.com/blueskyler-a444a/production-skycoin4444
+- **Personal portfolio:** https://skylerbluespillers.online
+- **LinkedIn:** https://www.linkedin.com/in/skyler-spillers-7ab494419
+- **GitHub:** https://github.com/blueskyler-a444a
 
-My engineering work includes TypeScript, React, Node.js, APIs, relational databases, CI/CD, cloud deployment, application security, and AI-assisted experiences.
+## About my work
 
-## Featured Project: SKYCOIN4444
+My work focuses on building and improving software across the application stack: frontend interfaces, backend APIs, relational databases, cloud infrastructure, CI/CD, testing, and application security. I’m particularly interested in combining software engineering with useful AI-assisted experiences.
 
-**[SKYCOIN4444](https://skycoin4444.com)** is an evolving technology and community ecosystem focused on learning, connection, games, creative tools, and HOPE AI.
+## Featured project: SKYCOIN4444
 
-- **Production:** [skycoin4444.com](https://skycoin4444.com)
-- **Staging:** [staging.skycoin4444.com](https://staging.skycoin4444.com)
-- **Source code:** [production-skycoin4444](https://github.com/blueskyler-a444a/production-skycoin4444)
-- **Project documentation:** [README](https://github.com/blueskyler-a444a/production-skycoin4444/blob/main/README.md) · [Developer notes](https://github.com/blueskyler-a444a/production-skycoin4444/blob/main/docs/DEV_NOTES.md)
-- **Technology:** TypeScript, React, Node.js, tRPC, MySQL, and cloud deployment
-- **Areas of exploration:** HOPE AI, community experiences, learning, language exchange, games, and charity-impact concepts
+[**SKYCOIN4444**](https://skycoin4444.com) is an evolving digital community and software ecosystem focused on learning, creating, connecting, and playing. Its areas of exploration include:
 
-The project is under active development. Feature listings are not a guarantee that every feature is complete or production-ready; release status should be verified in the live application and current project documentation.
+- **HOPE AI:** AI-assisted learning, explanations, and creative tools.
+- **Learning and language exchange:** educational experiences and guided practice.
+- **Community and creator tools:** ways for people to connect and share work.
+- **Games:** accessible, skill-focused interactive experiences.
+- **Experimental modules:** wallet, token, marketplace, and governance concepts that remain subject to separate technical, security, legal, and operational review.
 
-## Engineering Focus
+The project is actively developed. A feature listed in a roadmap or present in source code should not be assumed to be complete, independently audited, or production-ready. Current release status and evidence belong in the project documentation.
 
-- **Full stack:** TypeScript, React, Node.js, tRPC, SQL/MySQL
-- **DevOps:** CI/CD, GitHub Actions, deployment workflows, staging and production operations
-- **AI integration:** LLM-powered assistants and user-facing AI workflows
-- **Security and reliability:** authentication design, privacy-conscious implementation, testing, observability, and release hardening
+## Engineering interests
 
-## Education
+- **Software development:** TypeScript, JavaScript, React, Node.js, APIs, SQL, and MySQL
+- **Cloud and DevOps:** CI/CD, GitHub Actions, deployment workflows, and infrastructure operations
+- **AI:** practical AI integrations and user-facing assistant workflows
+- **Quality and security:** automated testing, authentication design, privacy, reliability, and release readiness
 
-- **M.S. in DevOps Software Engineering** — in progress
-- **B.S. in Information Technology, Software Development concentration** — Southern New Hampshire University
-- **Full-Stack Engineer Certificate** — Codecademy
+## Education and continuous learning
 
-## Connect with Skyler Blue Spillers
+I continue to develop my skills through formal study, technical projects, and hands-on software engineering practice. This profile emphasizes demonstrated project work and current learning rather than implying professional certifications or credentials that are not documented here.
 
-- **LinkedIn:** [Skyler Blue Spillers](https://www.linkedin.com/in/skyler-spillers-7ab494419)
-- **Website:** [skylerbluespillers.online](https://skylerbluespillers.online)
-- **Company:** Innovative Information Technology Resolutions LLC
-- **Project:** [SKYCOIN4444](https://skycoin4444.com)
-- **Email:** [iitrskylerblue4444@gmail.com](mailto:iitrskylerblue4444@gmail.com)
-- **GitHub:** [@blueskyler-a444a](https://github.com/blueskyler-a444a)
+## Connect and explore
+
+- Explore the [SKYCOIN4444 website](https://skycoin4444.com).
+- Review the [main source repository](https://github.com/blueskyler-a444a/production-skycoin4444).
+- Read the repository's [development notes](https://github.com/blueskyler-a444a/production-skycoin4444/blob/main/docs/DEV_NOTES.md).
+- Connect on [LinkedIn](https://www.linkedin.com/in/skyler-spillers-7ab494419).
+
+**Skyler Blue Spillers**  
+Founder of SKYCOIN4444 · Software Engineering · AI · Cloud & DevOps
