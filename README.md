@@ -1,10 +1,15 @@
 # Skyler Blue Spillers
 
-**Founder of SKYCOIN4444 | Full-Stack Software Engineer | DevOps & AI Integration | Author**
+**Skyler Blue Spillers — Founder of SKYCOIN4444 | Full-Stack Software Engineer | DevOps & AI Integration | Author**
 
-Northwest Arkansas, United States
+Welcome to the official GitHub profile of **Skyler Blue Spillers**. This account is maintained by Skyler Blue Spillers, founder of SKYCOIN4444 and Innovative Information Technology Resolutions LLC (IITR).
 
-## About
+- **GitHub profile:** [github.com/blueskyler-a444a](https://github.com/blueskyler-a444a)
+- **LinkedIn:** [Skyler Blue Spillers](https://www.linkedin.com/in/skyler-spillers-7ab494419)
+- **Personal website:** [skylerbluespillers.online](https://skylerbluespillers.online)
+- **SKYCOIN4444:** [skycoin4444.com](https://skycoin4444.com)
+
+## About Skyler Blue Spillers
 
 I'm Skyler Blue Spillers, founder of **SKYCOIN4444** and Innovative Information Technology Resolutions LLC (IITR). I build full-stack software, cloud infrastructure, and practical AI integrations, with a focus on making ambitious products reliable, understandable, and useful.
 
@@ -36,10 +41,10 @@ The project is under active development. Feature listings are not a guarantee th
 - **B.S. in Information Technology, Software Development concentration** — Southern New Hampshire University
 - **Full-Stack Engineer Certificate** — Codecademy
 
-## Connect
+## Connect with Skyler Blue Spillers
 
-- **Website:** [skylerbluespillers.online](https://skylerbluespillers.online)
 - **LinkedIn:** [Skyler Blue Spillers](https://www.linkedin.com/in/skyler-spillers-7ab494419)
+- **Website:** [skylerbluespillers.online](https://skylerbluespillers.online)
 - **Company:** Innovative Information Technology Resolutions LLC
 - **Project:** [SKYCOIN4444](https://skycoin4444.com)
 - **Email:** [iitrskylerblue4444@gmail.com](mailto:iitrskylerblue4444@gmail.com)
